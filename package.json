@@ -1,0 +1,26 @@
+{
+  "name": "front-desk",
+  "private": true,
+  "description": "A chat box that answers from a text file and ends in an email",
+  "license": "MIT",
+  "author": "Caio Sensini",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "node --test",
+    "exam": "node --env-file=.dev.vars exam/exam.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.16.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.170.0"
+  },
+  "overrides": {
+    "ws": "^8.23.1"
+  }
+}
